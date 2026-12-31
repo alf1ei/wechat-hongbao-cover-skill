@@ -1,0 +1,5 @@
+name: "wechat-hongbao-cover"
+title: "微信红包封面制作"
+description: "按微信规格做一整套红包封面：封面图、封面挂件、气泡挂件，含生图、PIL 排版校验、预览图和提交包；不跑任何第三方红包 skill 的脚本。"
+category: "Work and knowledge"
+include_in_prompt: false
